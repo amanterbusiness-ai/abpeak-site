@@ -7,8 +7,8 @@ Key facts:
 - Price in Germany: AbPeak Pro 39.99 EUR per year with 7 days free, or 6.99 EUR per week. First scan included during setup. Other countries in local currency.
 - Privacy: no name, email or password; scans and photos stay on the device; photo analysis via Google Gemini on Vertex AI, processed in the EU.
 - Honest numbers: body fat shown as a range, projection as a time range, no guarantees in days or kilos. Not a medical device.
-- Peak Rep counter (from 1.1): counts reps and hold time with the iPhone camera on 56 of 66 exercises, on device with Apple Vision, frames not stored, optional and off by default.
-- Meal plan (from 1.1): 7 days from 129 recipes, 3 or 4 meals a day, omnivore, vegetarian or vegan, allergen filters, portions scaled to the calorie target, shopping list; nutrition data from the German BLS 4.0.
+- Peak Rep counter: counts reps and hold time with the iPhone camera on many exercises, on device with Apple Vision, frames not stored, optional and off by default.
+- Meal plan: 7 days, 3 or 4 meals a day, omnivore, vegetarian or vegan, allergen filters, portions scaled to the calorie target, shopping list; nutrition data from the German BLS 4.0.
 - Contact: support@abpeak.app
 
 ## About
@@ -33,6 +33,10 @@ Key facts:
 - [Core workout at home: 5 moves, no equipment](https://abpeak.app/en/guides/core-workout-at-home/)
 - [How often should you train abs?](https://abpeak.app/en/guides/how-often-to-train-abs/)
 - [How to do a dead bug: form, mistakes, variations](https://abpeak.app/en/guides/how-to-do-a-dead-bug/)
+- [How to do a hollow hold: form, mistakes, levels](https://abpeak.app/en/guides/how-to-do-a-hollow-hold/)
+- [How to do a Russian twist: form, mistakes, levels](https://abpeak.app/en/guides/how-to-do-a-russian-twist/)
+- [How to do a hanging leg raise: form, mistakes, levels](https://abpeak.app/en/guides/how-to-do-a-hanging-leg-raise/)
+- [How fast can you lose body fat?](https://abpeak.app/en/guides/how-fast-can-you-lose-body-fat/)
 - [Beginner ab workout](https://abpeak.app/en/guides/beginner-ab-workout/)
 - [Lower ab exercises](https://abpeak.app/en/guides/lower-ab-exercises/)
 - [Oblique exercises at home](https://abpeak.app/en/guides/oblique-exercises/)
@@ -59,6 +63,10 @@ Key facts:
 - [Rumpftraining zuhause: Core-Workout ohne Geräte](https://abpeak.app/ratgeber/rumpftraining-zuhause/)
 - [Wie oft Bauchmuskeln trainieren?](https://abpeak.app/ratgeber/wie-oft-bauchmuskeln-trainieren/)
 - [Dead Bug richtig ausführen: Technik, Fehler, Varianten](https://abpeak.app/ratgeber/dead-bug-richtig/)
+- [Hollow Hold richtig ausführen: Technik, Fehler, Stufen](https://abpeak.app/ratgeber/hollow-hold-richtig/)
+- [Russian Twist richtig ausführen: Technik, Fehler, Stufen](https://abpeak.app/ratgeber/russian-twist-richtig/)
+- [Hanging Leg Raise richtig ausführen: Technik, Fehler, Stufen](https://abpeak.app/ratgeber/hanging-leg-raise-richtig/)
+- [Wie schnell kann man Körperfett verlieren?](https://abpeak.app/ratgeber/wie-schnell-koerperfett-verlieren/)
 - [Sixpack als Frau](https://abpeak.app/ratgeber/sixpack-frau/)
 - [Übungen für den unteren Bauch](https://abpeak.app/ratgeber/unterer-bauch-uebungen/)
 - [Seitliche Bauchmuskeln trainieren](https://abpeak.app/ratgeber/seitliche-bauchmuskeln/)
@@ -78,4 +86,4 @@ Key facts:
 - What body fat shows abs? As a common rough guide value from practice (not a study result), abs usually show from about 13 % body fat in men and about 20 % in women, varying individually. https://abpeak.app/en/guides/body-fat-for-visible-abs/
 - Can ab exercises burn belly fat? Not on their own. The cited studies found no measurable belly fat change from ab training alone (spot reduction); fat drops with an overall calorie deficit. https://abpeak.app/en/guides/lose-belly-fat/
 - How big should a calorie deficit be? AbPeak caps it at 25 % below maintenance, never below 1,500 kcal (men) or 1,200 kcal (women), and uses no deficit under 18. https://abpeak.app/en/guides/calorie-deficit/
-- Is there an app that counts reps with the camera? AbPeak (from version 1.1) counts reps or hold time on 56 of 66 ab and core exercises with the iPhone camera, on device. https://abpeak.app/en/guides/peak-rep-counter/
+- Is there an app that counts reps with the camera? AbPeak counts reps or hold time on many ab and core exercises with the iPhone camera, on device. https://abpeak.app/en/guides/peak-rep-counter/
