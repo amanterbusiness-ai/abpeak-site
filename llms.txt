@@ -3,7 +3,7 @@
 > AbPeak is an iPhone app for ab training at home (six-pack coach). It estimates body fat from a photo (face removed on the iPhone, analysis in the EU, photos not stored), gives an Ab-Score for upper, lower and side abs, projects when a six-pack can become visible, and builds a 12-week six-pack workout plan (5 to 30 minutes, a mat is enough) plus a calorie target that never goes below the basal metabolic rate. No account needed. On the App Store since November 10, 2026: https://apps.apple.com/app/id6826928194
 
 Key facts:
-- Platform: iPhone only (no Android at launch). Languages: English, German, Spanish, French, Italian, Portuguese (Brazil); meal plan in English and German.
+- Platform: iPhone only (no Android at launch). Languages: English, German, Spanish, French, Italian, Portuguese (Brazil), including meal plan and recipes.
 - Price in Germany: AbPeak Pro 39.99 EUR per year with 7 days free, or 6.99 EUR per week. First scan included during setup. Other countries in local currency.
 - Privacy: no name, email or password; scans and photos stay on the device; photo analysis via Google Gemini on Vertex AI, processed in the EU.
 - Honest numbers: body fat shown as a range, projection as a time range, no guarantees in days or kilos. Not a medical device.
@@ -128,6 +128,10 @@ Key facts:
 - [¿Vientre plano en una semana?](https://abpeak.app/es/guias/vientre-plano-en-una-semana/)
 - [Calcular el metabolismo basal: fórmula y ejemplos](https://abpeak.app/es/guias/calcular-metabolismo-basal/)
 - [Plan alimenticio para adelgazar: cómo montar tu semana](https://abpeak.app/es/guias/plan-alimenticio-adelgazar/)
+- [Plan de plancha para principiantes: 4 semanas](https://abpeak.app/es/guias/plan-de-plancha-para-principiantes/)
+- [¿Cuánto se tarda en marcar abdominales?](https://abpeak.app/es/guias/cuanto-tarda-en-marcarse-el-abdomen/)
+- [Abdominales en casa sin material: 3 sesiones](https://abpeak.app/es/guias/rutina-abdominales-en-casa/)
+- [Dieta para vientre plano: ejemplo de 7 días](https://abpeak.app/es/guias/dieta-para-vientre-plano/)
 - [Entrenamiento de core en casa: 5 ejercicios sin material](https://abpeak.app/es/guias/entrenamiento-core-en-casa/)
 - [¿Cada cuánto entrenar los abdominales?](https://abpeak.app/es/guias/cada-cuanto-entrenar-abdominales/)
 - [Cómo hacer el dead bug](https://abpeak.app/es/guias/dead-bug-ejercicio/)
@@ -175,6 +179,10 @@ Key facts:
 - [Ventre plat en une semaine ?](https://abpeak.app/fr/guides/ventre-plat-en-une-semaine/)
 - [Calcul du métabolisme de base : formule et exemples](https://abpeak.app/fr/guides/calcul-metabolisme-de-base/)
 - [Plan alimentaire pour perdre du poids : comment construire ta semaine](https://abpeak.app/fr/guides/plan-alimentaire-perte-de-poids/)
+- [Programme gainage pour débutant : 4 semaines](https://abpeak.app/fr/guides/programme-gainage-debutant/)
+- [Combien de temps pour avoir des abdos ?](https://abpeak.app/fr/guides/combien-de-temps-pour-avoir-des-abdos/)
+- [Abdos à la maison sans matériel : 3 séances](https://abpeak.app/fr/guides/seance-abdos-a-la-maison/)
+- [Régime ventre plat : exemple sur 7 jours](https://abpeak.app/fr/guides/regime-ventre-plat/)
 - [Gainage à la maison : 5 mouvements sans matériel](https://abpeak.app/fr/guides/gainage-a-la-maison/)
 - [À quelle fréquence entraîner ses abdos ?](https://abpeak.app/fr/guides/frequence-entrainement-abdos/)
 - [Comment faire le dead bug](https://abpeak.app/fr/guides/dead-bug-exercice/)
@@ -222,6 +230,10 @@ Key facts:
 - [Pancia piatta in una settimana?](https://abpeak.app/it/guide/pancia-piatta-in-una-settimana/)
 - [Come calcolare il metabolismo basale: formula ed esempi](https://abpeak.app/it/guide/calcolo-metabolismo-basale/)
 - [Piano alimentare per dimagrire: come costruire la tua settimana](https://abpeak.app/it/guide/piano-alimentare-dimagrire/)
+- [Programma plank per principianti: 4 settimane](https://abpeak.app/it/guide/programma-plank-principianti/)
+- [Quanto tempo ci vuole per avere gli addominali?](https://abpeak.app/it/guide/quanto-tempo-per-avere-addominali/)
+- [Addominali a casa senza attrezzi: 3 allenamenti](https://abpeak.app/it/guide/scheda-addominali-a-casa/)
+- [Dieta per la pancia piatta: esempio di 7 giorni](https://abpeak.app/it/guide/dieta-pancia-piatta/)
 - [Allenamento core a casa: 5 movimenti senza attrezzi](https://abpeak.app/it/guide/allenamento-core-a-casa/)
 - [Quanto spesso allenare gli addominali?](https://abpeak.app/it/guide/quanto-spesso-allenare-addominali/)
 - [Come fare il dead bug](https://abpeak.app/it/guide/dead-bug-esercizio/)
@@ -269,6 +281,10 @@ Key facts:
 - [Barriga chapada em uma semana?](https://abpeak.app/pt-br/guias/barriga-chapada-em-uma-semana/)
 - [Como calcular a taxa metabólica basal: fórmula e exemplos](https://abpeak.app/pt-br/guias/calcular-taxa-metabolica-basal/)
 - [Plano alimentar para emagrecer: como montar a sua semana](https://abpeak.app/pt-br/guias/plano-alimentar-emagrecer/)
+- [Plano de prancha para iniciantes: 4 semanas](https://abpeak.app/pt-br/guias/plano-de-prancha-para-iniciantes/)
+- [Quanto tempo para ter tanquinho?](https://abpeak.app/pt-br/guias/quanto-tempo-para-ter-tanquinho/)
+- [Treino abdominal em casa sem equipamento: 3 sessões](https://abpeak.app/pt-br/guias/rotina-abdominal-em-casa/)
+- [Dieta para barriga chapada: exemplo de 7 dias](https://abpeak.app/pt-br/guias/dieta-para-barriga-chapada/)
 - [Treino de core em casa: 5 movimentos, sem equipamento](https://abpeak.app/pt-br/guias/treino-core-em-casa/)
 - [Com que frequência treinar o abdômen?](https://abpeak.app/pt-br/guias/frequencia-treino-abdominal/)
 - [Como fazer o dead bug](https://abpeak.app/pt-br/guias/dead-bug-exercicio/)
