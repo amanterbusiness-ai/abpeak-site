@@ -6,6 +6,13 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
   Cross-Origin-Opener-Policy: same-origin
 
+# The embeddable calculators are the only pages other websites may show in a frame.
+/embed/*
+  ! X-Frame-Options
+
+/en/embed/*
+  ! X-Frame-Options
+
 # Hashed build assets never change: cache for a year.
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable

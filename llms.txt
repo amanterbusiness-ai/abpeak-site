@@ -20,6 +20,9 @@ Key facts:
 - [Privacy policy (EN)](https://abpeak.app/en/privacy/)
 
 ## Free tools
+- [Six-pack calculator: weeks until abs show (EN)](https://abpeak.app/en/six-pack-calculator/) / [Sixpack-Rechner (DE)](https://abpeak.app/sixpack-rechner/)
+- [BMR calculator (EN)](https://abpeak.app/en/bmr-calculator/) / [Grundumsatz-Rechner (DE)](https://abpeak.app/grundumsatz-rechner/)
+- [Plank timer with a four-week plan (EN)](https://abpeak.app/en/plank-timer/) / [Plank-Timer (DE)](https://abpeak.app/plank-timer/)
 - [Body fat calculator, U.S. Navy method (EN)](https://abpeak.app/en/body-fat-calculator/) / [Körperfett-Rechner (DE)](https://abpeak.app/koerperfett-rechner/)
 - [Calorie calculator (EN)](https://abpeak.app/en/calorie-calculator/) / [Kalorienbedarf-Rechner (DE)](https://abpeak.app/kalorienbedarf-rechner/)
 - [Ab workout with timer (EN)](https://abpeak.app/en/guides/home-ab-workout-timer/)
@@ -88,7 +91,7 @@ Key facts:
 - [Sixpack-Ernährung](https://abpeak.app/ratgeber/sixpack-ernaehrung/)
 - [Flacher Bauch in einer Woche?](https://abpeak.app/ratgeber/flacher-bauch-in-einer-woche/)
 - [Grundumsatz berechnen](https://abpeak.app/ratgeber/grundumsatz-berechnen/)
-- [Ernährungsplan zum Abnehmen](https://abpeak.app/ratgeber/ernaehrungsplan-abnehmen/)
+- [Diätplan zum Abnehmen: Plan für 7 Tage](https://abpeak.app/ratgeber/ernaehrungsplan-abnehmen/)
 - [Peak Rep-Zähler: Wiederholungen per Kamera zählen](https://abpeak.app/ratgeber/peak-rep-zaehler/)
 
 ## Short answers (quotable)
