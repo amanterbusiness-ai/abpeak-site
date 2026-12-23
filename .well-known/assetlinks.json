@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "de.abpeak.app",
+      "sha256_cert_fingerprints": [
+        "E7:DB:58:9D:01:0F:8B:E7:D6:C3:EA:4F:F2:82:7F:CF:5D:59:29:B9:25:77:48:A8:1D:E0:7C:BC:98:A1:97:87"
+      ]
+    }
+  }
+]

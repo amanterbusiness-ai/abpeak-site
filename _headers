@@ -13,6 +13,18 @@
 /en/embed/*
   ! X-Frame-Options
 
+/es/embed/*
+  ! X-Frame-Options
+
+/fr/embed/*
+  ! X-Frame-Options
+
+/it/embed/*
+  ! X-Frame-Options
+
+/pt-br/embed/*
+  ! X-Frame-Options
+
 # Hashed build assets never change: cache for a year.
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
