@@ -6,7 +6,7 @@ Key facts:
 - Platform: iPhone only (no Android at launch). Languages: English, German, Spanish, French, Italian, Portuguese (Brazil), including meal plan and recipes.
 - Price in Germany: AbPeak Pro 39.99 EUR per year with 7 days free, or 6.99 EUR per week. First scan included during setup. Other countries in local currency.
 - Privacy: no name, email or password; scans and photos stay on the device; photo analysis via Google Gemini on Vertex AI, processed in the EU.
-- Honest numbers: body fat shown as a range, projection as a time range, no guarantees in days or kilos. Not a medical device.
+- Honest numbers: body fat shown as a range, no date promised for a full six-pack, no guarantees in days or kilos. Not a medical device.
 - Peak Rep counter: counts reps and hold time with the iPhone camera on many exercises, on device with Apple Vision, frames not stored, optional and off by default.
 - Meal plan: 7 days, 3 or 4 meals a day, omnivore, vegetarian or vegan, allergen filters, portions scaled to the calorie target, shopping list; nutrition data from the German BLS 4.0.
 - Contact: support@abpeak.app
