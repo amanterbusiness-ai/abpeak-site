@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "ios": {
+    "minVersion": "1.0",
+    "disabled": []
+  }
+}
