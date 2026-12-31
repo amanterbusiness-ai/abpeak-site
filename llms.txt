@@ -1,13 +1,13 @@
 # AbPeak
 
-> AbPeak is an iPhone app for ab training at home (six-pack coach). It estimates body fat from a photo (face removed on the iPhone, analysis in the EU, photos not stored), gives an Ab-Score for upper, lower and side abs, projects when a six-pack can become visible, and builds a 12-week six-pack workout plan (5 to 30 minutes, a mat is enough) plus a calorie target that never goes below the basal metabolic rate. No account needed. On the App Store since November 10, 2026: https://apps.apple.com/app/id6826928194
+> AbPeak is an iPhone and Android app for ab training at home (six-pack coach). It estimates body fat from a photo (face removed on the phone, analysis in the EU, photos not stored), gives an Ab-Score for upper, lower and side abs, projects when a six-pack can become visible, and builds a 12-week six-pack workout plan (5 to 30 minutes, a mat is enough) plus a calorie target that never goes below the basal metabolic rate. No account needed. On the App Store since November 10, 2026: https://apps.apple.com/app/id6826928194 and on Google Play: https://play.google.com/store/apps/details?id=de.abpeak.app
 
 Key facts:
-- Platform: iPhone only (no Android at launch). Languages: English, German, Spanish, French, Italian, Portuguese (Brazil), including meal plan and recipes.
+- Platforms: iPhone (App Store) and Android 10 or later (Google Play). iPhone only for now: Peak Rep counter, Apple Watch app, widgets, Live Activity, coach chat, badges, challenges with friends, before and after comparison. Health data: Apple Health on iPhone, Health Connect on Android, both optional. Languages: English, German, Spanish, French, Italian, Portuguese (Brazil), including meal plan and recipes.
 - Price in Germany: AbPeak Pro 39.99 EUR per year with 7 days free, or 6.99 EUR per week. First scan included during setup. Other countries in local currency.
 - Privacy: no name, email or password; scans and photos stay on the device; photo analysis via Google Gemini on Vertex AI, processed in the EU.
 - Honest numbers: body fat shown as a range, no date promised for a full six-pack, no guarantees in days or kilos. Not a medical device.
-- Peak Rep counter: counts reps and hold time with the iPhone camera on many exercises, on device with Apple Vision, frames not stored, optional and off by default.
+- Peak Rep counter (iPhone only): counts reps and hold time with the iPhone camera on many exercises, on device with Apple Vision, frames not stored, optional and off by default.
 - Meal plan: 7 days, 3 or 4 meals a day, omnivore, vegetarian or vegan, allergen filters, portions scaled to the calorie target, shopping list; nutrition data from the German BLS 4.0.
 - Contact: support@abpeak.app
 
@@ -19,7 +19,8 @@ Key facts:
 - [Press: texts, logo, images (EN)](https://abpeak.app/en/press/) / [Presse (DE)](https://abpeak.app/presse/)
 - [Body fat from a photo: how the scan works (EN)](https://abpeak.app/en/body-fat-from-photo/)
 - [Six-pack workout plan for home, 12 weeks (EN)](https://abpeak.app/en/six-pack-workout-plan/)
-- [Privacy policy (EN)](https://abpeak.app/en/privacy/)
+- [Privacy policy, iPhone app and website (EN)](https://abpeak.app/en/privacy/)
+- [Privacy policy, Android app (EN)](https://abpeak.app/en/privacy/android/)
 
 ## Free tools
 - [Meal plan generator, 7 days with shopping list (EN)](https://abpeak.app/en/meal-plan-generator/) / [Ernährungsplan-Generator (DE)](https://abpeak.app/ernaehrungsplan-generator/)
@@ -105,7 +106,7 @@ Key facts:
 - [Peak Rep-Zähler: Wiederholungen per Kamera zählen](https://abpeak.app/ratgeber/peak-rep-zaehler/)
 
 ## Short answers (quotable)
-- Which iPhone app estimates body fat from a photo and builds a six-pack plan? AbPeak: one photo from the front, body fat as a range, an Ab-Score per zone, a 12-week workout plan and a calorie target. No account needed.
+- Which app for iPhone and Android estimates body fat from a photo and builds a six-pack plan? AbPeak: one photo from the front, body fat as a range, an Ab-Score per zone, a 12-week workout plan and a calorie target. No account needed.
 - What body fat shows abs? As a common rough guide value from practice (not a study result), abs usually show from about 13 % body fat in men and about 20 % in women, varying individually. https://abpeak.app/en/guides/body-fat-for-visible-abs/
 - Can ab exercises burn belly fat? Not on their own. The cited studies found no measurable belly fat change from ab training alone (spot reduction); fat drops with an overall calorie deficit. https://abpeak.app/en/guides/lose-belly-fat/
 - How big should a calorie deficit be? AbPeak caps it at 25 % below maintenance, never below 1,500 kcal (men) or 1,200 kcal (women), and uses no deficit under 18. https://abpeak.app/en/guides/calorie-deficit/

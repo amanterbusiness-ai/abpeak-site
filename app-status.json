@@ -3,5 +3,10 @@
   "ios": {
     "minVersion": "2.1.4",
     "disabled": []
+  },
+  "android": {
+    "minVersion": "1.0",
+    "latestCode": 17,
+    "disabled": []
   }
 }
