@@ -1,9 +1,10 @@
 # AbPeak
 
-> AbPeak is an iPhone and Android app for ab training at home (six-pack coach). It estimates body fat from a photo (face removed on the phone, analysis in the EU, photos not stored), gives an Ab-Score for upper, lower and side abs, projects when a six-pack can become visible, and builds a 12-week six-pack workout plan (5 to 30 minutes, a mat is enough) plus a calorie target that never goes below the basal metabolic rate. No account needed. On the App Store since November 10, 2026: https://apps.apple.com/app/id6826928194 and on Google Play: https://play.google.com/store/apps/details?id=de.abpeak.app
+> AbPeak is an iPhone and Android app for ab training at home (six-pack coach). It estimates body fat from a photo (face removed on the phone, analysis in the EU, photos not stored), gives an Ab-Score with six sub-scores and two focus zones, projects when a six-pack can become visible, and builds a 12-week six-pack workout plan (5 to 30 minutes, a mat is enough) plus a calorie target that never goes below the basal metabolic rate. No account needed. On the App Store since November 10, 2026: https://apps.apple.com/app/id6826928194 and on Google Play: https://play.google.com/store/apps/details?id=de.abpeak.app
 
 Key facts:
-- Platforms: iPhone (App Store) and Android 10 or later (Google Play). iPhone only for now: Peak Rep counter, Apple Watch app, widgets, Live Activity, coach chat, badges, challenges with friends, before and after comparison. Health data: Apple Health on iPhone, Health Connect on Android, both optional. Languages: English, German, Spanish, French, Italian, Portuguese (Brazil), including meal plan and recipes.
+- Platforms: iPhone and iPad with iOS 26 or later (App Store) and Android 10 or later (Google Play). iPhone only for now: Peak Rep counter, Apple Watch app, widgets, Live Activity, coach chat, badges, challenges with friends, before and after comparison. Health data: Apple Health on iPhone, Health Connect on Android, both optional. Languages: English, German, Spanish, French, Italian, Portuguese (Brazil), including meal plan and recipes.
+- Scans: one photo from the front per scan, one scan per week with AbPeak Pro, three extra scans for 2.99 EUR in Germany.
 - Price in Germany: AbPeak Pro 39.99 EUR per year with 7 days free, or 6.99 EUR per week. First scan included during setup. Other countries in local currency.
 - Privacy: no name, email or password; scans and photos stay on the device; photo analysis via Google Gemini on Vertex AI, processed in the EU.
 - Honest numbers: body fat shown as a range, no date promised for a full six-pack, no guarantees in days or kilos. Not a medical device.
@@ -66,6 +67,11 @@ Key facts:
 - [Flat stomach in a week? What is possible](https://abpeak.app/en/guides/flat-stomach-in-a-week/)
 - [How to calculate BMR (Mifflin-St Jeor)](https://abpeak.app/en/guides/bmr-formula/)
 - [7-day meal plan for weight loss with a shopping list](https://abpeak.app/en/guides/weight-loss-meal-plan/)
+- [Can ChatGPT estimate body fat from a photo?](https://abpeak.app/en/guides/chatgpt-body-fat/)
+- [Can ChatGPT make a good ab workout plan?](https://abpeak.app/en/guides/chatgpt-ab-workout-plan/)
+- [Cancel a fitness app subscription](https://abpeak.app/en/guides/cancel-fitness-app-subscription/)
+- [Skinny fat to abs: what helps](https://abpeak.app/en/guides/skinny-fat/)
+- [Can you get abs after 40?](https://abpeak.app/en/guides/abs-after-40/)
 - [Peak Rep counter: count reps with the camera](https://abpeak.app/en/guides/peak-rep-counter/)
 - [All guides](https://abpeak.app/en/guides/)
 
@@ -88,6 +94,11 @@ Key facts:
 - [Erhaltungskalorien berechnen](https://abpeak.app/ratgeber/erhaltungskalorien-berechnen/)
 - [Sixpack-Trainingsplan für Männer: 4 Wochen](https://abpeak.app/ratgeber/sixpack-trainingsplan-maenner/)
 - [Ich trainiere im Gym: Warum sehe ich kein Sixpack?](https://abpeak.app/ratgeber/gym-kein-sixpack/)
+- [Kann ChatGPT mein Körperfett vom Foto schätzen?](https://abpeak.app/ratgeber/koerperfett-mit-chatgpt/)
+- [KI-Trainingsplan: Was ChatGPT kann](https://abpeak.app/ratgeber/ki-trainingsplan/)
+- [Fitness-App-Abo kündigen](https://abpeak.app/ratgeber/fitness-app-abo-kuendigen/)
+- [Was hilft bei Skinny Fat?](https://abpeak.app/ratgeber/skinny-fat/)
+- [Sixpack mit 40 oder 50](https://abpeak.app/ratgeber/sixpack-ab-40/)
 - [Muskelkater im Bauch: Ursachen, Dauer, was hilft](https://abpeak.app/ratgeber/muskelkater-bauch/)
 - [Bauchroller richtig benutzen: Technik, Fehler, Stufen](https://abpeak.app/ratgeber/bauchroller-richtig/)
 - [Sixpack als Frau](https://abpeak.app/ratgeber/sixpack-frau/)
