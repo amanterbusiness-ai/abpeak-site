@@ -5,8 +5,8 @@
     "disabled": []
   },
   "android": {
-    "minVersion": "1.0",
-    "latestCode": 17,
+    "minVersion": "2.1.1",
+    "latestCode": 19,
     "disabled": []
   }
 }
